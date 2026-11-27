@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Profil resmi Wisnu Ramadhan — Pelajar SMK Bangun Nusa Bangsa, investor muda, dan trader forex yang berfokus pada manajemen risiko serta analisis teknikal dan fundamental."
+  />
+  <title>Wisnu Ramadhan — Investor Muda &amp; Forex Trader | SMK Bangun Nusa Bangsa</title>
+  <style>
+    :root {
+      --bg: #060b16;
+      --bg-elevated: #0b1324;
+      --surface: #10192d;
+      --surface-hover: #15223c;
+      --text: #f8fafc;
+      --text-soft: #cbd5e1;
+      --muted: #94a3b8;
+      --emerald: #10b981;
+      --emerald-bright: #34d399;
+      --emerald-soft: rgba(16, 185, 129, 0.14);
+      --gold: #f59e0b;
+      --gold-soft: rgba(245, 158, 11, 0.12);
+      --border: rgba(148, 163, 184, 0.15);
+      --border-strong: rgba(16, 185, 129, 0.35);
+      --shadow: 0 20px 45px rgba(2, 6, 23, 0.55);
+      --radius: 16px;
+      --radius-sm: 10px;
+      --max-w: 1120px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(16, 185, 129, 0.12), transparent 36%),
+        radial-gradient(circle at 85% 18%, rgba(245, 158, 11, 0.08), transparent 32%);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(6, 11, 22, 0.84);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.2px;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--emerald), #059669);
+      color: #031d12;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.9rem;
+      box-shadow: 0 6px 18px rgba(16, 185, 129, 0.28);
+    }
+
+    .brand span.accent {
+      color: var(--emerald-bright);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    .nav-links a {
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .nav-cta {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--emerald-soft);
+      border: 1px solid var(--border-strong);
+      color: var(--emerald-bright) !important;
+      font-weight: 600;
+      font-size: 0.88rem;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .nav-cta:hover {
+      background: rgba(16, 185, 129, 0.22);
+      transform: translateY(-1px);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 76px 0 64px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--emerald-soft);
+      border: 1px solid var(--border-strong);
+      color: var(--emerald-bright);
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald-bright);
+      box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.2);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.25rem, 4.6vw, 3.45rem);
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+
+    .hero-subtitle {
+      font-size: 1.12rem;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .hero-desc {
+      color: var(--text-soft);
+      font-size: 1.03rem;
+      max-width: 580px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--emerald), #059669);
+      color: #031d12;
+      box-shadow: 0 10px 25px rgba(16, 185, 129, 0.25);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-hover);
+      border-color: rgba(148, 163, 184, 0.35);
+    }
+
+    .hero-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .pill {
+      font-size: 0.83rem;
+      color: var(--muted);
+      background: rgba(16, 25, 45, 0.85);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .hero-panel {
+      background: linear-gradient(180deg, rgba(16, 25, 45, 0.95), rgba(11, 19, 36, 0.98));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-panel-media {
+      position: relative;
+      border-bottom: 1px solid var(--border);
+      background: #081020;
+    }
+
+    .hero-panel-media img {
+      width: 100%;
+      height: 255px;
+      object-fit: cover;
+    }
+
+    .hero-panel-body {
+      padding: 20px;
+    }
+
+    .panel-title {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--emerald-bright);
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .stat-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .stat-item {
+      background: rgba(6, 11, 22, 0.6);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+    }
+
+    .stat-item strong {
+      display: block;
+      font-size: 0.95rem;
+      color: var(--text);
+      margin-bottom: 2px;
+    }
+
+    .stat-item span {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* Sections */
+    section {
+      padding: 68px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-header {
+      max-width: 720px;
+      margin-bottom: 36px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-size: clamp(1.6rem, 3vw, 2.15rem);
+      line-height: 1.22;
+      margin-bottom: 12px;
+    }
+
+    .section-desc {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    /* Tentang Saya */
+    .about-layout {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .story-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+
+    .story-box p + p {
+      margin-top: 14px;
+    }
+
+    .story-box p {
+      color: var(--text-soft);
+      font-size: 0.98rem;
+    }
+
+    .principles-stack {
+      display: grid;
+      gap: 16px;
+    }
+
+    .principle-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--emerald);
+      border-radius: var(--radius-sm);
+      padding: 18px 20px;
+    }
+
+    .principle-card h3 {
+      font-size: 1.02rem;
+      margin-bottom: 6px;
+    }
+
+    .principle-card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    /* Keahlian */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .skill-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-strong);
+      background: var(--surface-hover);
+    }
+
+    .skill-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--emerald-soft);
+      border: 1px solid var(--border-strong);
+      color: var(--emerald-bright);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 1.1rem;
+      margin-bottom: 18px;
+    }
+
+    .skill-card.gold .skill-icon {
+      background: var(--gold-soft);
+      border-color: rgba(245, 158, 11, 0.35);
+      color: var(--gold);
+    }
+
+    .skill-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
+
+    .skill-card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 18px;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      font-size: 0.78rem;
+      color: var(--text-soft);
+      background: rgba(6, 11, 22, 0.65);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    /* Galeri */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .gallery-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+
+    .gallery-card:hover {
+      border-color: rgba(148, 163, 184, 0.32);
+    }
+
+    .gallery-media {
+      background: #081020;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+    }
+
+    .gallery-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .gallery-caption {
+      padding: 18px 20px;
+    }
+
+    .gallery-caption strong {
+      display: block;
+      font-size: 1.02rem;
+      margin-bottom: 4px;
+    }
+
+    .gallery-caption span {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    /* Disclaimer & Kontak */
+    .disclaimer-box {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.1), rgba(245, 158, 11, 0.04));
+      border: 1px solid rgba(245, 158, 11, 0.32);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      color: #fde68a;
+      font-size: 0.94rem;
+      margin-bottom: 32px;
+    }
+
+    .disclaimer-box strong {
+      color: #fbbf24;
+    }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .contact-card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 8px;
+    }
+
+    .contact-card p {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 13px 16px;
+      font-size: 0.93rem;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .contact-item:hover {
+      border-color: var(--border-strong);
+      background: var(--surface-hover);
+    }
+
+    .contact-label {
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+
+    .contact-value {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 40px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .about-layout,
+      .skills-grid,
+      .contact-card {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 48px 0 44px;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+        padding: 18px 22px 22px;
+        background: rgba(6, 11, 22, 0.97);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .gallery-grid,
+      .stat-list {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 48px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#beranda" class="brand" aria-label="Beranda Wisnu Ramadhan">
+        <span class="brand-mark">WR</span>
+        <span>Wisnu <span class="accent">Ramadhan</span></span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+      >
+        &#9776;
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#tentang">Tentang Saya</a></li>
+        <li><a href="#keahlian">Keahlian</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#kontak" class="nav-cta">Kontak</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="beranda">
+    <!-- Hero Section -->
+    <section class="hero" style="border-top: none;">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            Pelajar SMK Bangun Nusa Bangsa &bull; Investor Muda
+          </div>
+          <h1>Wisnu Ramadhan</h1>
+          <p class="hero-subtitle">Forex Trader &amp; Analis Pasar Keuangan</p>
+          <p class="hero-desc">
+            Siswa <strong>SMK Bangun Nusa Bangsa</strong> yang mendalami dunia investasi dan
+            <strong>trading forex</strong> dengan pendekatan berbasis data. Berfokus pada pembacaan struktur pasar,
+            <strong>manajemen risiko</strong> yang ketat, serta kombinasi analisis teknikal dan fundamental
+            lintas instrumen investasi.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#keahlian" class="btn btn-primary">Lihat Portofolio &amp; Keahlian</a>
+            <a href="#kontak" class="btn btn-secondary">Hubungi Saya</a>
+          </div>
+
+          <div class="hero-highlights">
+            <span class="pill">Trading Forex</span>
+            <span class="pill">Manajemen Risiko</span>
+            <span class="pill">Analisis Teknikal &amp; Fundamental</span>
+            <span class="pill">Saham, Emas &amp; Aset Digital</span>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Ringkasan fokus trading dan investasi">
+          <div class="hero-panel-media">
+            <!-- Ganti src dengan foto ruang kerja analisis trading asli jika diinginkan -->
+            <img
+              src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23081122'/%3E%3Cstop offset='100%25' stop-color='%23101d35'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='500' fill='url(%23bg)'/%3E%3Cg stroke='%231e293b' stroke-width='1'%3E%3Cline x1='0' y1='100' x2='800' y2='100'/%3E%3Cline x1='0' y1='200' x2='800' y2='200'/%3E%3Cline x1='0' y1='300' x2='800' y2='300'/%3E%3Cline x1='0' y1='400' x2='800' y2='400'/%3E%3Cline x1='160' y1='0' x2='160' y2='500'/%3E%3Cline x1='320' y1='0' x2='320' y2='500'/%3E%3Cline x1='480' y1='0' x2='480' y2='500'/%3E%3Cline x1='640' y1='0' x2='640' y2='500'/%3E%3C/g%3E%3Cpath d='M40 380 L130 335 L200 355 L285 270 L355 295 L455 205 L535 235 L630 140 L740 105' fill='none' stroke='%2310b981' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cg%3E%3Cline x1='140' y1='290' x2='140' y2='375' stroke='%2310b981' stroke-width='3'/%3E%3Crect x='130' y='310' width='20' height='45' rx='3' fill='%2310b981'/%3E%3Cline x1='210' y1='305' x2='210' y2='385' stroke='%23f59e0b' stroke-width='3'/%3E%3Crect x='200' y='325' width='20' height='38' rx='3' fill='%23f59e0b'/%3E%3Cline x1='285' y1='230' x2='285' y2='320' stroke='%2310b981' stroke-width='3'/%3E%3Crect x='275' y='250' width='20' height='50' rx='3' fill='%2310b981'/%3E%3Cline x1='360' y1='245' x2='360' y2='335' stroke='%23ef4444' stroke-width='3'/%3E%3Crect x='350' y='265' width='20' height='45' rx='3' fill='%23ef4444'/%3E%3Cline x1='455' y1='175' x2='455' y2='270' stroke='%2310b981' stroke-width='3'/%3E%3Crect x='445' y='195' width='20' height='55' rx='3' fill='%2310b981'/%3E%3Cline x1='540' y1='190' x2='540' y2='280' stroke='%23f59e0b' stroke-width='3'/%3E%3Crect x='530' y='210' width='20' height='40' rx='3' fill='%23f59e0b'/%3E%3Cline x1='630' y1='110' x2='630' y2='210' stroke='%2310b981' stroke-width='3'/%3E%3Crect x='620' y='130' width='20' height='55' rx='3' fill='%2310b981'/%3E%3C/g%3E%3Crect x='36' y='28' width='255' height='44' rx='10' fill='%23060b16' stroke='%2310b981' stroke-opacity='0.45'/%3E%3Ctext x='56' y='56' fill='%23f8fafc' font-family='sans-serif' font-size='18' font-weight='700'%3EEUR/USD &bull; XAU/USD Monitor%3C/text%3E%3C/svg%3E"
+              alt="Ilustrasi grafik candlestick dan analisis struktur pasar forex"
+            />
+          </div>
+          <div class="hero-panel-body">
+            <div class="panel-title">Fokus Strategi Utama</div>
+            <div class="stat-list">
+              <div class="stat-item">
+                <strong>Pasar Utama</strong>
+                <span>Forex Major, Cross &amp; Emas</span>
+              </div>
+              <div class="stat-item">
+                <strong>Pendekatan</strong>
+                <span>Price Action &amp; Makro</span>
+              </div>
+              <div class="stat-item">
+                <strong>Prioritas</strong>
+                <span>Perlindungan Modal &amp; R:R</span>
+              </div>
+              <div class="stat-item">
+                <strong>Institusi</strong>
+                <span>SMK Bangun Nusa Bangsa</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Tentang Saya -->
+    <section id="tentang">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Tentang Saya</span>
+          <h2>Profil &amp; Perjalanan di Dunia Investasi</h2>
+          <p class="section-desc">
+            Memadukan disiplin belajar di bangku sekolah dengan riset pasar keuangan secara konsisten.
+          </p>
+        </div>
+
+        <div class="about-layout">
+          <div class="story-box">
+            <p>
+              Saya <strong>Wisnu Ramadhan</strong>, seorang pelajar di <strong>SMK Bangun Nusa Bangsa</strong>
+              yang mulai menekuni literasi keuangan dan pasar modal sejak usia sekolah. Ketertarikan pada
+              pergerakan ekonomi global mendorong saya untuk mempelajari mekanisme pasar valuta asing (forex)
+              serta berbagai instrumen investasi lainnya secara bertahap dan terukur.
+            </p>
+            <p>
+              Dalam praktik trading maupun berinvestasi, saya meyakini bahwa konsistensi jangka panjang tidak
+              dibangun dari spekulasi cepat, melainkan dari kesabaran menunggu peluang terbaik, pencatatan
+              jurnal transaksi yang rapi, dan evaluasi berkala atas setiap keputusan yang diambil.
+            </p>
+            <p>
+              Setiap analisis diawali dengan pemetaan tren besar, penentuan area harga penting, serta perhitungan
+              batas risiko sebelum mengeksekusi posisi agar keseimbangan antara aktivitas belajar di SMK Bangun
+              Nusa Bangsa dan pengembangan portofolio tetap terjaga dengan baik.
+            </p>
+          </div>
+
+          <div class="principles-stack">
+            <div class="principle-card">
+              <h3>Disiplin Manajemen Risiko</h3>
+              <p>
+                Menentukan batas kerugian maksimal (stop loss) dan ukuran lot secara presisi sebelum masuk pasar
+                untuk menjaga ketahanan modal.
+              </p>
+            </div>
+            <div class="principle-card">
+              <h3>Pendekatan Analitis Terstruktur</h3>
+              <p>
+                Menghindari keputusan emosional dengan menyelaraskan analisis teknikal multi-timeframe dan sentimen
+                data ekonomi makro.
+              </p>
+            </div>
+            <div class="principle-card">
+              <h3>Evaluasi &amp; Pengembangan Berkelanjutan</h3>
+              <p>
+                Mendokumentasikan setiap skenario pasar dalam jurnal trading untuk memperbaiki kualitas eksekusi
+                dari waktu ke waktu.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Keahlian & Instrumen Investasi -->
+    <section id="keahlian">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Keahlian &amp; Instrumen</span>
+          <h2>Kompetensi Trading &amp; Portofolio Investasi</h2>
+          <p class="section-desc">
+            Keahlian utama di pasar forex yang dilengkapi pemahaman terhadap beragam instrumen investasi untuk
+            diversifikasi yang sehat.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div>
+              <div class="skill-icon" aria-hidden="true">FX</div>
+              <h3>Trading Forex</h3>
+              <p>
+                Menganalisis pasangan mata uang utama dan silang berdasarkan pergerakan price action, struktur
+                pasar (market structure), sesi likuiditas, serta pengendalian risiko per posisi.
+              </p>
+            </div>
+            <div class="tag-row">
+              <span class="tag">Price Action</span>
+              <span class="tag">Market Structure</span>
+              <span class="tag">Risk Management</span>
+            </div>
+          </article>
+
+          <article class="skill-card gold">
+            <div>
+              <div class="skill-icon" aria-hidden="true">TA</div>
+              <h3>Analisis Teknikal &amp; Fundamental</h3>
+              <p>
+                Menggabungkan pembacaan grafik multi-timeframe, area support-resistance dan supply-demand dengan
+                pemantauan kalender ekonomi global serta kebijakan suku bunga.
+              </p>
+            </div>
+            <div class="tag-row">
+              <span class="tag">Multi-Timeframe</span>
+              <span class="tag">Kalender Ekonomi</span>
+              <span class="tag">Sentimen Pasar</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div>
+              <div class="skill-icon" aria-hidden="true">PF</div>
+              <h3>Diversifikasi Instrumen Lain</h3>
+              <p>
+                Mempelajari dan mengalokasikan portofolio secara bertahap pada instrumen di luar forex—seperti
+                saham unggulan, komoditas emas (XAU), dan aset digital—sesuai profil risiko.
+              </p>
+            </div>
+            <div class="tag-row">
+              <span class="tag">Saham</span>
+              <span class="tag">Emas / Komoditas</span>
+              <span class="tag">Aset Digital</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeri Foto -->
+    <section id="galeri">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Galeri Foto</span>
+          <h2>Dokumentasi Aktivitas &amp; Ruang Analisis</h2>
+          <p class="section-desc">
+            Ilustrasi profil pelajar dan ruang analisis pasar. Setiap tag <code>&lt;img&gt;</code> sudah dilengkapi
+            atribut <code>src</code> dan <code>alt</code> yang jelas agar mudah diganti dengan foto asli Wisnu Ramadhan.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <div class="gallery-media">
+              <!-- GANTI src DI BAWAH INI DENGAN FOTO PROFIL ASLI WISNU RAMADHAN (misal: images/wisnu-sekolah.jpg) -->
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230c182e'/%3E%3Cstop offset='100%25' stop-color='%23162746'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='500' fill='url(%23g1)'/%3E%3Ccircle cx='400' cy='185' r='74' fill='%231e3358' stroke='%2310b981' stroke-width='3'/%3E%3Ccircle cx='400' cy='165' r='30' fill='%23cbd5e1'/%3E%3Cpath d='M345 245 C355 210 445 210 455 245' fill='%23cbd5e1'/%3E%3Crect x='235' y='295' width='330' height='84' rx='14' fill='%23081122' stroke='%23334155'/%3E%3Ctext x='400' y='332' text-anchor='middle' fill='%23f8fafc' font-family='sans-serif' font-size='22' font-weight='700'%3EWisnu Ramadhan%3C/text%3E%3Ctext x='400' y='360' text-anchor='middle' fill='%2310b981' font-family='sans-serif' font-size='15' font-weight='600'%3ESMK Bangun Nusa Bangsa%3C/text%3E%3C/svg%3E"
+                alt="Foto profil pelajar Wisnu Ramadhan dari SMK Bangun Nusa Bangsa"
+              />
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Profil Pelajar SMK Bangun Nusa Bangsa</strong>
+              <span>Placeholder foto profil Wisnu Ramadhan — ganti atribut <code>src</code> dengan foto asli.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-media">
+              <!-- GANTI src DI BAWAH INI DENGAN FOTO RUANG KERJA TRADING ASLI (misal: images/workspace-trading.jpg) -->
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cdefs%3E%3ClinearGradient id='g2' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23081122'/%3E%3Cstop offset='100%25' stop-color='%2311223b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='500' fill='url(%23g2)'/%3E%3Crect x='130' y='80' width='540' height='280' rx='16' fill='%23050a14' stroke='%23334155' stroke-width='3'/%3E%3Crect x='152' y='102' width='496' height='236' rx='8' fill='%230b1528'/%3E%3Cpath d='M180 285 L255 240 L325 260 L410 185 L485 210 L565 145 L625 130' fill='none' stroke='%2310b981' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M180 300 L260 285 L340 292 L420 250 L500 265 L625 220' fill='none' stroke='%23f59e0b' stroke-width='2.5' stroke-dasharray='6 6'/%3E%3Crect x='365' y='360' width='70' height='36' fill='%231e293b'/%3E%3Crect x='295' y='396' width='210' height='16' rx='8' fill='%23334155'/%3E%3Ctext x='180' y='136' fill='%2394a3b8' font-family='sans-serif' font-size='15' font-weight='600'%3ERuang Kerja Analisis Chart &amp; Manajemen Risiko%3C/text%3E%3C/svg%3E"
+                alt="Ilustrasi meja dan layar monitor untuk analisis grafik trading forex dan investasi"
+              />
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Ruang Kerja Analisis Trading</strong>
+              <span>Pemantauan grafik harga, penyusunan rencana transaksi, dan evaluasi jurnal pasar.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Disclaimer & Kontak -->
+    <section id="kontak">
+      <div class="container">
+        <div class="disclaimer-box" role="note">
+          <strong>Catatan Edukasi &amp; Disclaimer:</strong> Seluruh informasi pada halaman profil ini dibuat untuk
+          keperluan portofolio pribadi dan edukasi literasi finansial. Konten ini bukan merupakan nasihat keuangan
+          pasti ataupun ajakan transaksi. Trading forex, saham, komoditas, maupun aset digital memiliki risiko;
+          selalu lakukan riset mandiri dan terapkan manajemen risiko sesuai kemampuan masing-masing.
+        </div>
+
+        <div class="contact-card">
+          <div>
+            <span class="section-tag">Kontak &amp; Jejaring</span>
+            <h3>Terhubung dengan Wisnu Ramadhan</h3>
+            <p>
+              Terbuka untuk diskusi seputar edukasi pasar keuangan, analisis teknikal, maupun kolaborasi kegiatan
+              pelajar di SMK Bangun Nusa Bangsa.
+            </p>
+          </div>
+
+          <div class="contact-list">
+            <a class="contact-item" href="mailto:wisnu.ramadhan@example.com">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">wisnu.ramadhan@example.com</span>
+            </a>
+            <a class="contact-item" href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+              <span class="contact-label">Instagram</span>
+              <span class="contact-value">@wisnuramadhan.fx</span>
+            </a>
+            <div class="contact-item">
+              <span class="contact-label">Sekolah</span>
+              <span class="contact-value">SMK Bangun Nusa Bangsa</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; <span id="year">2026</span> Wisnu Ramadhan &mdash; SMK Bangun Nusa Bangsa</div>
+      <div>Portofolio Profil Investor Muda &amp; Forex Trader</div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    if (menuToggle && navLinks) {
+      menuToggle.addEventListener("click", () => {
+        const isOpen = navLinks.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      navLinks.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+    }
+
+    const yearEl = document.getElementById("year");
+    if (yearEl) {
+      yearEl.textContent = String(new Date().getFullYear());
+    }
+  </script>
+</body>
+</html>
